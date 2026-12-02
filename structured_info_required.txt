@@ -1,0 +1,43 @@
+1️⃣ Medical Emergency Agent
+
+Purpose: Quickly assess health crises & prepare info for paramedics / nurses.
+
+Fields to capture:
+- Patient name, age, phone
+- Location address
+- Emergency type
+- Symptoms description
+- Urgency level (severe, moderate, minor)
+- Allergies, medications
+- Emergency contact person
+
+⚡ Why useful: Paramedics/triage nurses get all critical medical history & situation upfront, reducing delays.
+
+2️⃣ Police Emergency Agent
+
+Purpose: Capture crime/incident info without victims waiting hours to file FIR/paper reports.
+
+Fields to capture:
+- Reporter name, phone
+- Incident location
+- Type of incident
+- Time of incident
+- Description
+- Suspect details
+- Urgency level
+
+⚡ Why useful: Police officers get ready-to-act incident details, cutting down manual paperwork and enabling faster action.
+
+3️⃣ Electricity Issues Agent
+
+Purpose: Handle civic/utility emergencies (outages, sparks, accidents with wires).
+
+Fields to capture:
+- Reporter name, phone
+- Location
+- Type of issue
+- Severity level
+- Time issue started
+- Description
+
+⚡ Why useful: Electricity dept. receives precise problem reports, avoids long complaint calls & site surveys.
